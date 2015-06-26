@@ -1,3 +1,10 @@
+The bundleconfig.json file is a collection of bundles. Multiple config files can be placed anywhere in the project directory structure.
+
+    [
+      { },  // Bundle 1
+      { },  // Bundle 2, etc...
+    ]
+
 ### outputFileName
 
     [
