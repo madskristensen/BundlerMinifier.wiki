@@ -40,6 +40,12 @@ A collection of files to bundle together. These are relative paths to the bundle
 
 Minification options for the output type. This is not a required option and will default to enabled: `minify: { enabled: true }`.
 
+Different configuration options are available depending on the output file type.
+
+* [CSS Minifier](cssminifier)
+* [JavaScript Minifier](jsminifier)
+* [HTML Minifier](htmlminifier)
+
 ### includeInProject
 
     [
