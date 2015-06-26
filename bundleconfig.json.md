@@ -5,6 +5,8 @@ The bundleconfig.json file is a collection of bundles. Multiple config files can
       { },  // Bundle 2, etc...
     ]
 
+## Bundle Options
+
 ### outputFileName
 
     [
@@ -13,7 +15,7 @@ The bundleconfig.json file is a collection of bundles. Multiple config files can
       }
     ]
 
-The name of the bundle file to ouput. This can contain a relative path from the bundleconfig.json file.
+The name of the bundle file to ouput. This can contain a relative path from the bundleconfig.json file. This option is required to be set.
 
 ### inputFiles
 
@@ -26,7 +28,7 @@ The name of the bundle file to ouput. This can contain a relative path from the 
       }
     ]
 
-A collection of files to bundle together. These are relative paths to the bundleconfig.json.
+A collection of files to bundle together. These are relative paths to the bundleconfig.json. This option is not required, but an empty value will yield an empty output file.
 
 ### minify
 
@@ -36,7 +38,7 @@ A collection of files to bundle together. These are relative paths to the bundle
       }
     ]
 
-Minification options for the output type.
+Minification options for the output type. This is not a required option and will default to enabled: `minify: { enabled: true }`.
 
 ### includeInProject
 
@@ -46,7 +48,7 @@ Minification options for the output type.
       }
     ]
 
-If the generated output files should be added to the Visual Studio project or not.
+If the generated output files should be added to the Visual Studio project or not. Not required and defaults to false.
 
 ### sourceMaps
 
@@ -56,4 +58,4 @@ If the generated output files should be added to the Visual Studio project or no
       }
     ]
 
-If source maps should be generated for the bundled file.
+If source maps should be generated for the bundled file. Not required and defaults to false.
