@@ -1,6 +1,6 @@
 Welcome to the BundlerMinifier wiki!
 
-* [bundleconfig.json Format](bundleconfig)
+* [bundleconfig.josn Format](bundleconfig.json)
 
 ### Minifiers
 
