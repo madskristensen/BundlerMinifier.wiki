@@ -60,7 +60,7 @@ If the generated output files should be added to the Visual Studio project or no
 
     [
       {
-        "sourceMaps": true/false
+        "sourceMap": true/false
       }
     ]
 
