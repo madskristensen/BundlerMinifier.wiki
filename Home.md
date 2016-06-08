@@ -1,6 +1,6 @@
 Welcome to the BundlerMinifier wiki!
 
-Documentation on [bundleconfig.json Format](bundleconfig.json)
+Documentation on [bundleconfig.json](bundleconfig.json-specs)
 
 ## Usage
 The Bundler & Minifier consists of 2 separate parts:
