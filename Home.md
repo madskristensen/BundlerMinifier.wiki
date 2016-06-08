@@ -20,7 +20,7 @@ When installation in `project.json` is done, you are ready to setup the tasks.
 #### Setup tasks in tasks.json
 
 
-```json
+```js
 {
     "version": "0.1.0",
     "command": "dotnet",
@@ -68,7 +68,7 @@ Processing wwwroot/js/site.min.js
 ### Command Line Interface (.NET Core)
 The CLI tool must be installed into `project.json` to make it available.
 
-```json
+```js
 "tools": {
   "BundlerMinifier.Core": {
     "version": "2.*",
