@@ -12,6 +12,7 @@ The Bundler & Minifier consists of 2 separate parts:
 The Visual Studio extension automates the usage of 
 
 ### Visual Studio Code
+* [Setup tasks](https://github.com/madskristensen/BundlerMinifier/wiki/vscode/setup-tasks)
 
 ### Command Line Interface
 
