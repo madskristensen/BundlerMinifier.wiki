@@ -1,11 +1,19 @@
 Welcome to the BundlerMinifier wiki!
 
-* [bundleconfig.json Format](bundleconfig.json)
+Documentation on [bundleconfig.json Format](bundleconfig.json)
 
-## Visual Studio
+## Usage
+The Bundler & Minifier consists of 2 separate parts:
 
-## Visual Studio Code
+- An extension for Visual Studio
+- A command line interface
 
-## ASP.NET
+### Visual Studio
+
+### Visual Studio Code
+
+### Command Line Interface
+
+### ASP.NET Helpers
 
 * [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
