@@ -21,7 +21,11 @@ To use this tool in Visual Studio Code, you first need to install it in `project
 When installation in `project.json` is done, you are ready to setup the tasks.
 
 #### Setup tasks in tasks.json
+If you haven't setup any tasks for your project yet, start by invoking the command bar by hitting F1. Then type tasks and select *Tasks: Configure Task Runner*
 
+![Configure Task Runner](https://raw.githubusercontent.com/madskristensen/BundlerMinifier/master/art/wiki/vscode-configure-tasks.png).
+
+This will create the `.vscode/tasks.json` file and you can add the following snippet:
 
 ```js
 {
