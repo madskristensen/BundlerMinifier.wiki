@@ -12,6 +12,21 @@ The Bundler & Minifier consists of 2 separate parts:
 The Visual Studio extension automates the usage of 
 
 ### Visual Studio Code
+To use this tool in Visual Studio Code, you first need to install it in `project.json` under the `tools` section:
+
+```json
+"tools": {
+  "BundlerMinifier.Core": {
+    "version": "2.*",
+    "imports": [
+      "portable-net45+win8+dnxcore50",
+      "portable-net40+sl5+win8+wp8+wpa81"
+    ]
+  }
+}
+```
+
+This will make the `dotnet bundle` commands available on the command line. See more at [Command Line Interface](#commandlineinterface)
 
 #### Setup tasks in tasks.json
 
