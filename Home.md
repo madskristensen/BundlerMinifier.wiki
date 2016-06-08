@@ -9,6 +9,7 @@ The Bundler & Minifier consists of 2 separate parts:
 - A command line interface
 
 ### Visual Studio
+The Visual Studio extension automates the usage of 
 
 ### Visual Studio Code
 
