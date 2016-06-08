@@ -56,6 +56,10 @@ When installation in `project.json` is done, you are ready to setup the tasks.
 }
 ```
 
+After configuring `tasks.json` you can now invoke the command bar (F1) and access the taks.
+
+![VSCode Command bar](https://raw.githubusercontent.com/madskristensen/BundlerMinifier/master/art/wiki/vscode-command-bar.png)
+
 Running the `bundle` task will produce output like this:
 
 ```cmd
