@@ -12,7 +12,41 @@ The Bundler & Minifier consists of 2 separate parts:
 The Visual Studio extension automates the usage of 
 
 ### Visual Studio Code
-* [Setup tasks](https://github.com/madskristensen/BundlerMinifier/wiki/vscode/setup-tasks)
+
+#### Setup tasks in tasks.json
+
+
+```json
+{
+    "version": "0.1.0",
+    "command": "dotnet",
+    "options": {
+        "cwd": "${workspaceRoot}/src/bundlertest"
+    },
+    "isShellCommand": true,
+    "showOutput": "always",
+    "tasks": [
+        {
+            "taskName": "build",
+            "isBuildCommand": true
+        },
+        {
+            "taskName": "bundle"
+        },
+        {
+            "taskName": "clean",
+            "args": [ "bundle", "clean" ],
+            "suppressTaskName": true
+        },
+        {
+            "taskName": "watch",
+            "args": [ "bundle", "watch" ],
+            "suppressTaskName": true,
+            "isWatching": true
+        }
+    ]
+}
+```
 
 ### Command Line Interface (.NET Core)
 The CLI tool must be installed into `project.json` to make it available.
