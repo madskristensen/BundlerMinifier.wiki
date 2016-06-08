@@ -3,9 +3,10 @@ Welcome to the BundlerMinifier wiki!
 Documentation on [bundleconfig.json](bundleconfig.json-specs)
 
 ## Usage
-The Bundler & Minifier consists of 2 separate parts:
+The Bundler & Minifier consists can be used in a variety of ways:
 
 - An extension for Visual Studio
+- Visual Studio Code integration
 - A command line interface
 
 ### Visual Studio
