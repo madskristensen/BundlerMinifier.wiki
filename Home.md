@@ -33,7 +33,7 @@ This will create the `.vscode/tasks.json` file and you can add the following sni
     "command": "dotnet",
     "options": {
         // Make sure this points to the directory containing project.json
-        "cwd": "${workspaceRoot}/src/bundlertest"
+        "cwd": "${workspaceRoot}/src/MyApp"
     },
     "isShellCommand": true,
     "showOutput": "always",
