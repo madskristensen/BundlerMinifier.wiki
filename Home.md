@@ -23,7 +23,7 @@ When installation in `project.json` is done, you are ready to setup the tasks.
 #### Setup tasks in tasks.json
 If you haven't setup any tasks for your project yet, start by invoking the command bar by hitting F1. Then type tasks and select *Tasks: Configure Task Runner*
 
-![Configure Task Runner](https://raw.githubusercontent.com/madskristensen/BundlerMinifier/master/art/wiki/vscode-configure-tasks.png).
+![Configure Task Runner](https://raw.githubusercontent.com/madskristensen/BundlerMinifier/master/art/wiki/vscode-configure-tasks.png)
 
 This will create the `.vscode/tasks.json` file and you can add the following snippet:
 
@@ -91,12 +91,14 @@ The CLI tool must be installed into `project.json` to make it available.
 }
 ```
 
+The working directory must be the same location as where the `project.json` file is.
+
 #### dotnet bundle
+This is the main function. Running `dotnet bundle` will automatically find the `bundleconfig.json` file if it exist in the working directory.
 
 #### dotnet bundle clean
 
 #### dotnet bundle watch
 
 ### ASP.NET Helpers
-
-* [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
+The `bundleconfig.json` file can be read at runtime by ASP.NET and automatically inject the needed `<script>` and `<link>` tags. Read more at [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
