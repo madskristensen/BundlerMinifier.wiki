@@ -51,6 +51,18 @@ When installation in `project.json` is done, you are ready to setup the tasks.
 }
 ```
 
+Running the `bundle` task will produce output like this:
+
+```cmd
+Running with configuration from c:\Users\name\Projects\MyApp\src\MyApp\bundleconfig.json
+Processing wwwroot/css/site.min.css
+  Bundled
+  Minified
+Processing wwwroot/js/site.min.js
+  Bundled
+  Minified
+```
+
 ### Command Line Interface (.NET Core)
 The CLI tool must be installed into `project.json` to make it available.
 
