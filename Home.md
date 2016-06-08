@@ -6,7 +6,7 @@ Documentation on [bundleconfig.json](bundleconfig.json-specs)
 The Bundler & Minifier consists can be used in a variety of ways:
 
 - An extension for [Visual Studio](#visual-studio)
-- [isual Studio Code integration]((#visual-studio-code
+- [Visual Studio Code integration](#visual-studio-code)
 - A [command line interface (.NET Core)](#command-line-interface-net-core)
 - [ASP.NET helpers](#aspnet-helpers)
 
