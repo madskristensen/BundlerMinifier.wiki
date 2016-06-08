@@ -25,6 +25,7 @@ When installation in `project.json` is done, you are ready to setup the tasks.
     "version": "0.1.0",
     "command": "dotnet",
     "options": {
+        // Make sure this points to the directory containing project.json
         "cwd": "${workspaceRoot}/src/bundlertest"
     },
     "isShellCommand": true,
