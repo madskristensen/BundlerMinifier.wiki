@@ -1,6 +1,6 @@
-Welcome to the BundlerMinifier wiki!
+Welcome to the Bundler & Minifier wiki!
 
-Documentation on [bundleconfig.json](bundleconfig.json-specs)
+The purpose of this project is to make it easier to concatenate (bundle) and minify CSS, JavaScript and HTML files without using a verbose toolchain.
 
 ## Usage
 The Bundler & Minifier consists can be used in a variety of ways:
