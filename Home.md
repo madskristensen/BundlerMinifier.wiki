@@ -1,5 +1,8 @@
 Welcome to the Bundler & Minifier wiki!
 
+[![Build status](https://ci.appveyor.com/api/projects/status/ktn1qy982qsprwb5?svg=true)](https://ci.appveyor.com/project/madskristensen/bundlerminifier)
+[![NuGet](https://img.shields.io/nuget/v/BundlerMinifier.Core.svg?style=flat)](https://www.nuget.org/packages/BundlerMinifier.Core/) 
+
 The purpose of this project is to make it easier to concatenate (bundle) and minify CSS, JavaScript and HTML files without using a verbose toolchain.
 
 ## Usage
