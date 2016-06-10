@@ -95,6 +95,14 @@ The CLI tool must be installed into `project.json` to make it available.
 }
 ```
 
+Optionally register the `dotnet bundle` command now available as a *precompile* script in `project.json`:
+
+```json
+"scripts": {
+  "precompile": [ "dotnet bundle" ]
+}
+```
+
 The working directory must be the same location as where the `project.json` file is.
 
 #### > `dotnet bundle`
