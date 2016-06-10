@@ -43,6 +43,7 @@ This will create the `.vscode/tasks.json` file and you can add the following sni
     "tasks": [
         {
             "taskName": "build",
+            "problemMatcher": "$msCompile",
             "isBuildCommand": true
         },
         {
