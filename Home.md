@@ -114,5 +114,8 @@ Executing `dotnet bundle clean` will delete all output files from disk.
 #### > `dotnet bundle watch`
 To automatically run the bundler when input files change, call `dotnet bundle watch`. This will monitor any file changes to input files in the working directory and execute the bundler automatically.
 
+#### > `dotnet bundle help`
+Get help on how to use the CLI.
+
 ### ASP.NET Helpers
 The `bundleconfig.json` file can be read at runtime by ASP.NET and automatically inject the needed `<script>` and `<link>` tags. Read more at [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
