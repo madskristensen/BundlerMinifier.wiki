@@ -120,5 +120,5 @@ Get help on how to use the CLI.
 ### ASP.NET Helpers
 The `bundleconfig.json` file can be read at runtime by ASP.NET and automatically inject the needed `<script>` and `<link>` tags. Read more at [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
 
-#### TagHelper
+#### ASP.NET Core TagHelper
 This is planned and will be coming soon...
