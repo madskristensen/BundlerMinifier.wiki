@@ -14,6 +14,7 @@ Let's look at how to use the following `bundleconfig.json` file.
   }
 ]
 ```
+Globbing patterns are supported for the `inputFiles` array just like it would be in `gulp.src()`.
 
 The Gulpfile.js that performs the bundling and minification have to require the `bundleconfig.json` file and then use it in the various tasks. It could look like this:
 
