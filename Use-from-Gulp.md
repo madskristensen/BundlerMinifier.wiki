@@ -22,14 +22,13 @@ The Gulpfile.js that performs the bundling and minification have to require the 
 "use strict";
 
 var gulp = require("gulp"),
-    rimraf = require("rimraf"),
     concat = require("gulp-concat"),
     cssmin = require("gulp-cssmin"),
     uglify = require("gulp-uglify"),
+    del = require("del"),
     bundleconfig = require("./bundleconfig.json");
 
 gulp.task("min", ["min:js", "min:css"]);
-gulp.task("clean", ["clean:js", "clean:css"]);
 
 gulp.task("min:js", function () {
     getBundles(".js").forEach(function (bundle) {
@@ -49,16 +48,12 @@ gulp.task("min:css", function () {
     });
 });
 
-gulp.task("clean:js", function (cb) {
-    getBundles(".js").forEach(function (bundle) {
-        rimraf(bundle.outputFileName, cb);
+gulp.task("clean", function () {
+    var files = bundleconfig.map(function (bundle) {
+        return bundle.outputFileName
     });
-});
 
-gulp.task("clean:css", function (cb) {
-    getBundles(".css").forEach(function (bundle) {
-        rimraf(bundle.outputFileName, cb);
-    });
+    return del(files);
 });
 
 gulp.task("watch", function () {
