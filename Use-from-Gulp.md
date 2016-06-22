@@ -28,13 +28,10 @@ var gulp = require("gulp"),
     uglify = require("gulp-uglify"),
     bundleconfig = require("./bundleconfig.json");
 
-function getBundles(extension) {
-    return bundleconfig.filter(function (bundle) {
-        return new RegExp(extension).test(bundle.outputFileName);
-    });
-}
+gulp.task("min", ["min:js", "min:css"]);
+gulp.task("clean", ["clean:js", "clean:css"]);
 
-gulp.task("min:js", function (cb) {
+gulp.task("min:js", function () {
     getBundles(".js").forEach(function (bundle) {
         gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
@@ -43,7 +40,7 @@ gulp.task("min:js", function (cb) {
     });
 });
 
-gulp.task("min:css", function (cb) {
+gulp.task("min:css", function () {
     getBundles(".css").forEach(function (bundle) {
         gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
@@ -51,9 +48,6 @@ gulp.task("min:css", function (cb) {
             .pipe(gulp.dest("."));
     });
 });
-
-gulp.task("min", ["min:js", "min:css"]);
-
 
 gulp.task("clean:js", function (cb) {
     getBundles(".js").forEach(function (bundle) {
@@ -67,5 +61,19 @@ gulp.task("clean:css", function (cb) {
     });
 });
 
-gulp.task("clean", ["clean:js", "clean:css"]);
+gulp.task("watch", function () {
+    getBundles(".js").forEach(function (bundle) {
+        gulp.watch(bundle.inputFiles, ["min:js"]);
+    });
+
+    getBundles(".css").forEach(function (bundle) {
+        gulp.watch(bundle.inputFiles, ["min:css"]);
+    });
+});
+
+function getBundles(extension) {
+    return bundleconfig.filter(function (bundle) {
+        return new RegExp(extension).test(bundle.outputFileName);
+    });
+}
 ```
