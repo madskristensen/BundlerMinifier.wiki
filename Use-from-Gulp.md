@@ -79,10 +79,10 @@ The `package.json` file used in this example looks like this:
 {
   "devDependencies": {
     "del": "2.2.1",
-    "gulp": "3.8.11",
-    "gulp-concat": "2.5.2",
+    "gulp": "3.9.1",
+    "gulp-concat": "2.6.0",
     "gulp-cssmin": "0.1.7",
-    "gulp-uglify": "1.2.0"
+    "gulp-uglify": "1.5.4"
   }
 }
 ```
