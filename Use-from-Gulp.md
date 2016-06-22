@@ -35,9 +35,7 @@ function getBundles(extension) {
 }
 
 gulp.task("min:js", function (cb) {
-    var bundles = getBundles(".js");
-
-    bundles.forEach(function (bundle) {
+    getBundles(".js").forEach(function (bundle) {
         gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(uglify())
@@ -46,9 +44,7 @@ gulp.task("min:js", function (cb) {
 });
 
 gulp.task("min:css", function (cb) {
-    var bundles = getBundles(".css");
-
-    bundles.forEach(function (bundle) {
+    getBundles(".css").forEach(function (bundle) {
         gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(cssmin())
@@ -60,17 +56,13 @@ gulp.task("min", ["min:js", "min:css"]);
 
 
 gulp.task("clean:js", function (cb) {
-    var bundles = getBundles(".js");
-
-    bundles.forEach(function (bundle) {
+    getBundles(".js").forEach(function (bundle) {
         rimraf(bundle.outputFileName, cb);
     });
 });
 
 gulp.task("clean:css", function (cb) {
-    var bundles = getBundles(".css");
-
-    bundles.forEach(function (bundle) {
+    getBundles(".css").forEach(function (bundle) {
         rimraf(bundle.outputFileName, cb);
     });
 });
