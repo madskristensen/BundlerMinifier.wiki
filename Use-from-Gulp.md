@@ -72,3 +72,17 @@ function getBundles(extension) {
     });
 }
 ```
+
+The `package.json` file used in this example looks like this:
+
+```json
+{
+  "devDependencies": {
+    "del": "2.2.1",
+    "gulp": "3.8.11",
+    "gulp-concat": "2.5.2",
+    "gulp-cssmin": "0.1.7",
+    "gulp-uglify": "1.2.0"
+  }
+}
+```
