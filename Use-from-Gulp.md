@@ -15,6 +15,8 @@ Let's look at how to use the following `bundleconfig.json` file.
 ]
 ```
 
+The Gulpfile.js that performs the bundling and minification have to require the `bundleconfig.json` file and then use it in the various tasks. It could look like this:
+
 ```js
 "use strict";
 
@@ -22,9 +24,8 @@ var gulp = require("gulp"),
     rimraf = require("rimraf"),
     concat = require("gulp-concat"),
     cssmin = require("gulp-cssmin"),
-    uglify = require("gulp-uglify");
-
-var bundleconfig = require("./bundleconfig.json");
+    uglify = require("gulp-uglify"),
+    bundleconfig = require("./bundleconfig.json");
 
 function getBundles(extension) {
     return bundleconfig.filter(function (bundle) {
