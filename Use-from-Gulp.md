@@ -86,7 +86,7 @@ The `package.json` file used in this example looks like this:
     "gulp-concat": "2.6.0",
     "gulp-cssmin": "0.1.7",
     "gulp-uglify": "1.5.4",
-    "merge-stream": 1.0.0"
+    "merge-stream": "1.0.0"
   }
 }
 ```
