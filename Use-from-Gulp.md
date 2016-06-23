@@ -25,27 +25,30 @@ var gulp = require("gulp"),
     concat = require("gulp-concat"),
     cssmin = require("gulp-cssmin"),
     uglify = require("gulp-uglify"),
+    merge = require("merge-stream"),
     del = require("del"),
     bundleconfig = require("./bundleconfig.json");
 
 gulp.task("min", ["min:js", "min:css"]);
 
 gulp.task("min:js", function () {
-    getBundles(".js").forEach(function (bundle) {
-        gulp.src(bundle.inputFiles, { base: "." })
+   var tasks = getBundles(".js").map(function (bundle) {
+        return gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(uglify())
             .pipe(gulp.dest("."));
     });
+    return merge(tasks);
 });
 
 gulp.task("min:css", function () {
-    getBundles(".css").forEach(function (bundle) {
-        gulp.src(bundle.inputFiles, { base: "." })
+    var tasks = getBundles(".css").map(function (bundle) {
+        return gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(cssmin())
             .pipe(gulp.dest("."));
     });
+    return merge(tasks);
 });
 
 gulp.task("clean", function () {
@@ -82,7 +85,8 @@ The `package.json` file used in this example looks like this:
     "gulp": "3.9.1",
     "gulp-concat": "2.6.0",
     "gulp-cssmin": "0.1.7",
-    "gulp-uglify": "1.5.4"
+    "gulp-uglify": "1.5.4",
+    "merge-stream": 1.0.0"
   }
 }
 ```
