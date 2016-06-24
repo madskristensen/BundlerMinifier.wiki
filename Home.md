@@ -82,7 +82,7 @@ Processing wwwroot/js/site.min.js
 ```
 
 ### Command Line Interface (.NET Core)
-The CLI tool must be installed into `project.json` to make it available.
+The CLI tool must be installed into `project.json` in the `tools` object to make it available.
 
 ```js
 "tools": {
