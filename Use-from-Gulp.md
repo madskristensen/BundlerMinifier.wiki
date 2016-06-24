@@ -24,15 +24,16 @@ The Gulpfile.js that performs the bundling and minification have to require the 
 var gulp = require("gulp"),
     concat = require("gulp-concat"),
     cssmin = require("gulp-cssmin"),
+    htmlmin = require("gulp-htmlmin"),
     uglify = require("gulp-uglify"),
     merge = require("merge-stream"),
     del = require("del"),
     bundleconfig = require("./bundleconfig.json");
 
-gulp.task("min", ["min:js", "min:css"]);
+gulp.task("min", ["min:js", "min:css", "min:html"]);
 
 gulp.task("min:js", function () {
-   var tasks = getBundles(".js").map(function (bundle) {
+    var tasks = getBundles(".js").map(function (bundle) {
         return gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(uglify())
@@ -46,6 +47,16 @@ gulp.task("min:css", function () {
         return gulp.src(bundle.inputFiles, { base: "." })
             .pipe(concat(bundle.outputFileName))
             .pipe(cssmin())
+            .pipe(gulp.dest("."));
+    });
+    return merge(tasks);
+});
+
+gulp.task("min:html", function () {
+    var tasks = getBundles(".html").map(function (bundle) {
+        return gulp.src(bundle.inputFiles, { base: "." })
+            .pipe(concat(bundle.outputFileName))
+            .pipe(htmlmin({ collapseWhitespace: true, minifyCSS: true, minifyJS: true }))
             .pipe(gulp.dest("."));
     });
     return merge(tasks);
@@ -67,6 +78,10 @@ gulp.task("watch", function () {
     getBundles(".css").forEach(function (bundle) {
         gulp.watch(bundle.inputFiles, ["min:css"]);
     });
+
+    getBundles(".html").forEach(function (bundle) {
+        gulp.watch(bundle.inputFiles, ["min:html"]);
+    });
 });
 
 function getBundles(extension) {
@@ -85,6 +100,7 @@ The `package.json` file used in this example looks like this:
     "gulp": "3.9.1",
     "gulp-concat": "2.6.0",
     "gulp-cssmin": "0.1.7",
+    "gulp-htmlmin": "0.1.7",
     "gulp-uglify": "1.5.4",
     "merge-stream": "1.0.0"
   }
