@@ -86,7 +86,7 @@ gulp.task("watch", function () {
 
 function getBundles(extension) {
     return bundleconfig.filter(function (bundle) {
-        return new RegExp(extension).test(bundle.outputFileName);
+        return new RegExp(`${extension}$`).test(bundle.outputFileName);
     });
 }
 ```
