@@ -86,13 +86,7 @@ The CLI tool must be installed into `project.json` in the `tools` object to make
 
 ```js
 "tools": {
-  "BundlerMinifier.Core": {
-    "version": "2.*",
-    "imports": [
-      "portable-net45+win8+dnxcore50",
-      "portable-net40+sl5+win8+wp8+wpa81"
-    ]
-  }
+  "BundlerMinifier.Core": "2.0.238"
 }
 ```
 
