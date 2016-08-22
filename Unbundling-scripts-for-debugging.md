@@ -41,7 +41,7 @@ namespace MyApplication
             else
             {
                 // we're not expanding the bundle to just add as-is
-                var fullPath = VirtualPathUtility.ToAbsolute(string.Format("~/{0}", bundlePath);
+                var fullPath = VirtualPathUtility.ToAbsolute(string.Format("~/{0}", bundlePath));
                 return new MvcHtmlString( string.Format("<script src='{0}' type='text/javascript'></script>", fullPath));
             }
         }
