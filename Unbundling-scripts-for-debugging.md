@@ -1,5 +1,7 @@
 During debugging it can be useful for your application to include all of the component scripts instead of the bundle.  One option for this is to use an HTML Helper to generate the script elements in your view.  
 
+# ASP.NET MVC5 
+
 ```C#
 using System;
 using System.Collections.Generic;
@@ -112,3 +114,7 @@ The second parameter `expandBundle` is optional and if omitted expanding the bun
     @Bundler.RenderScripts("Content/myApp/bundle.js", true)
     @Bundler.RenderScripts("Content/myApp/bundle.js", false)
 ```
+
+# ASP.NET CORE
+
+ASP.NET Core requires a different way to bundle, I have included  a way here https://gist.github.com/mohamedmansour/cd50123f8575daba7a7f12847b12da5d
