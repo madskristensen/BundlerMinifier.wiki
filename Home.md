@@ -14,10 +14,14 @@ The Bundler & Minifier consists can be used in a variety of ways:
 - [ASP.NET helpers](#aspnet-helpers)
 - [Use from Gulp](Use-from-Gulp)
 
+---
+
 ### Visual Studio
 For Visual Studio 2015 users it is highly recommended to use the free [Bundler & Minifier extension](https://visualstudiogallery.msdn.microsoft.com/9ec27da7-e24b-4d56-8064-fd7e88ac1c40).
 
 For more info on the Visual Studio extension, check out the [readme page](https://github.com/madskristensen/BundlerMinifier/blob/master/README.md).
+
+---
 
 ### Visual Studio Code
 To use this tool in Visual Studio Code, you first need to install it in `project.json`. See [Command Line Interface](#command-line-interface-net-core) for details.
@@ -81,6 +85,8 @@ Processing wwwroot/js/site.min.js
   Minified
 ```
 
+---
+
 ### Command Line Interface (.NET Core)
 The CLI tool must be installed into `project.json` in the `tools` object to make it available.
 
@@ -111,6 +117,8 @@ To automatically run the bundler when input files change, call `dotnet bundle wa
 
 #### > `dotnet bundle help`
 Get help on how to use the CLI.
+
+---
 
 ### ASP.NET Helpers
 The `bundleconfig.json` file can be read at runtime by ASP.NET and automatically inject the needed `<script>` and `<link>` tags. Read more at [Unbundling scripts for debugging](https://github.com/madskristensen/BundlerMinifier/wiki/Unbundling-scripts-for-debugging)
