@@ -15,7 +15,7 @@ The bundleconfig.json file is a collection of bundles. Multiple config files can
       }
     ]
 
-The name of the bundle file to ouput. This can contain a relative path from the bundleconfig.json file. This option is required to be set.
+The name of the bundle file to output. This can contain a relative path from the bundleconfig.json file. This option is required to be set.
 
 ### inputFiles
 
