@@ -36,7 +36,14 @@ namespace MyApplication
                 foreach (var inFile in inputFiles)
                 {
                     var fullPath = VirtualPathUtility.ToAbsolute(string.Format("~/{0}", inFile));
-                    sb.AppendLine(string.Format("<script src='{0}' type='text/javascript'></script>", fullPath));
+                    if (bundlePath.EndsWith(".css"))
+                    {
+                        sb.AppendLine(string.Format("<link href='{0}' rel='stylesheet'></link>", fullPath));
+                    }
+                    else
+                    {
+                        sb.AppendLine(string.Format("<script src='{0}' type='text/javascript'></script>", fullPath));
+                    }
                 }
                 return new MvcHtmlString(sb.ToString());
             }
@@ -44,7 +51,14 @@ namespace MyApplication
             {
                 // we're not expanding the bundle to just add as-is
                 var fullPath = VirtualPathUtility.ToAbsolute(string.Format("~/{0}", bundlePath));
-                return new MvcHtmlString( string.Format("<script src='{0}' type='text/javascript'></script>", fullPath));
+                if (bundlePath.EndsWith(".css"))
+                {
+                    return new MvcHtmlString(string.Format("<link href='{0}' rel='stylesheet'></link>", fullPath));
+                }
+                else
+                {
+                    return new MvcHtmlString(string.Format("<script src='{0}' type='text/javascript'></script>", fullPath));
+                }
             }
         }
 
