@@ -43,7 +43,7 @@ Minification options for the output type. This is not a required option and will
 Different configuration options are available depending on the output file type.
 
 * [CSS Minifier](cssminifier)
-* [JavaScript Minifier](jsminifier)
+* [JavaScript Minifier](JavaScript-Minifier-settings)
 * [HTML Minifier](htmlminifier)
 
 ### includeInProject
