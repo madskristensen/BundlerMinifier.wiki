@@ -96,6 +96,14 @@ The CLI tool must be installed into `project.json` in the `tools` object to make
 }
 ```
 
+For `.csproj`, add
+
+```xml
+<ItemGroup>
+    <DotNetCliToolReference Include="BundlerMinifier.Core" Version="2.0.238" />
+</ItemGroup>
+```
+
 Optionally register the `dotnet bundle` command now available as a *precompile* script in `project.json`:
 
 ```json
