@@ -1,1 +1,1 @@
- 
+ Will rewrite your URL()'s automatically to directly reference the original location.
