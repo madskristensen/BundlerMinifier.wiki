@@ -68,7 +68,7 @@ Forces all rules to be terminated with semicolons if set to true
 
 ### renameLocals
 
-Type: `bool` Default: `false`
+Type: `bool` Default: `true`
 
 `true` renames local variables
 
