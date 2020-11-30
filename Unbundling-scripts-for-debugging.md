@@ -132,3 +132,16 @@ The second parameter `expandBundle` is optional and if omitted expanding the bun
 # ASP.NET CORE
 
 ASP.NET Core requires a different way to bundle, I have included  a way here https://gist.github.com/mohamedmansour/cd50123f8575daba7a7f12847b12da5d
+
+Alternatively, using [UnbundleTagHelper](https://gist.github.com/vmsp/86ac52bef49fa396a22c8202b49077b6) will allow you to write
+
+``` cshtml
+<unbundle src="~/js/site.js">
+```
+
+and have it expand to
+
+``` cshtml
+<script src="/js/my_file1.js"></script>
+<script src="/js/my_file2.js"></script>
+```
