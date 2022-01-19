@@ -1,1 +1,0 @@
-ANDROID.DEVICE.XML/saml$%#&&
