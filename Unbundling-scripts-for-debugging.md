@@ -23,7 +23,7 @@ namespace MyApplication
             if (expandBundle ?? HttpContext.Current.IsDebuggingEnabled)
             {
                 // we're expanding the bundle so get the desired bundle configuration
-                string baseFolder = HttpContext.Current.Server.MapPath("");
+                string baseFolder = HttpContext.Current.Server.MapPath("~");
                 var configFile = Path.Combine(baseFolder, FILENAME);
                 var bundles = GetBundles(configFile);
                 var bundle = (from b in bundles where b.OutputFileName.Equals(bundlePath, StringComparison.InvariantCultureIgnoreCase) select b).FirstOrDefault();
